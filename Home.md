@@ -11,6 +11,6 @@ Welcome to the w4tyz
 𝒟𝓃𝒾 𝓅𝓇ℴ/𝒸𝓇𝒶𝒸𝓀/𝒹𝒶𝓇𝓀𝓈𝒽𝒾𝓅 
 ⋆♱✮♱⋆⋆♱✮♱⋆⋆♱✮♱⋆⋆♱✮♱⋆⋆♱✮♱⋆⋆♱✮♱⋆
 𝒯𝒽𝒶𝓃𝓀𝓈 𝒻ℴ𝓇 𝓇ℯ𝒶𝒹𝒾𝓃ℊ 
+<img width="2048" height="2048" alt="Không Có Tiêu Đề356_20251203172218" src="https://github.com/user-attachments/assets/e29e59fa-232f-4d1f-8759-d384ec2e02a0" />
 
-![2f25ff21ce0f14d16274a00866ba5746](https://github.com/user-attachments/assets/961adf38-be43-494f-a8dd-3bcd9c6ba6cc)
 
