@@ -12,4 +12,5 @@ Welcome to the w4tyz
 ⋆♱✮♱⋆⋆♱✮♱⋆⋆♱✮♱⋆⋆♱✮♱⋆⋆♱✮♱⋆⋆♱✮♱⋆
 𝒯𝒽𝒶𝓃𝓀𝓈 𝒻ℴ𝓇 𝓇ℯ𝒶𝒹𝒾𝓃ℊ 
 
-<img width="2048" height="2048" alt="Không Có Tiêu Đề352_20251203161934" src="https://github.com/user-attachments/assets/bef51d02-e108-459e-8cd8-727d338fac50" />
+![2f25ff21ce0f14d16274a00866ba5746](https://github.com/user-attachments/assets/961adf38-be43-494f-a8dd-3bcd9c6ba6cc)
+
